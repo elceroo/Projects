@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <h1 id="myH1">Timer</h1>
+    <div id="stopwatch-container">
+        <div id="clock-container">
+            <div id="timer">
+                00:00:00
+            </div>
+            <div id="time-inputs">
+                <input type="number" id="inputHours" placeholder="HH" min="0" style="width: 60px;">
+                <input type="number" id="inputMinutes" placeholder="MM" min="0" max="59">
+                <input type="number" id="inputSeconds" placeholder="SS" min="0" max="59">
+            </div>
+            <div>
+            <button id="startTimerBtn" onclick="startStopwatch()">Start</button>
+            <button id="pauseBtn" onclick="pauseStopwatch()">Pause</button>
+            <button id="resetTimerBtn" onclick="resetStopwatch()">Reset</button>
+            </div>
+
+        <div style="text-align: center;">
+            <button id="stopwatchBtn" onclick="location.href='stopwatch.html'">Stopwatch</button>
+        </div>
+        <div>
+            <button id="clockBtn" onclick="location.href='html.html'">Clock</button>
+        </div>
+        <div>
+            <button id="weatherBtn" onclick="location.href='weather.html'">Weather</button>
+        </div>
+    </div>
+    <script src="timer.js"></script>
+</body>
+</html>
